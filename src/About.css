@@ -1,0 +1,11 @@
+.about-pic {
+width: 150px;
+  height: 150px; 
+  object-fit: cover;
+  border: 5px solid #fff;
+}
+
+.highlight {
+  color: #2a5298;
+  font-weight: 600;
+}
